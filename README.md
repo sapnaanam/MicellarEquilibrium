@@ -1,7 +1,5 @@
 # A Linked Equilibrium and Spectroscopic Framework for Micellar Drug Solubilization
 
-**Manuscript download.** Use the [verified MicellarEquilibrium v1.0.0 manuscript](https://github.com/sapnaanam/MicellarEquilibrium/releases/download/v1.0.0/FINAL_MANUSCRIPT.pdf). On 13 December 2026, the Zenodo record linked below served a different document under the filename `FINAL_MANUSCRIPT.pdf`. The equation guide matched this release.
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160071.svg)](https://doi.org/10.5281/zenodo.25160071)  
 [Zenodo record for version 1.0.0](https://doi.org/10.5281/zenodo.25160071)
 

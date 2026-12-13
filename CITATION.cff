@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the Zenodo report record. For the verified manuscript, use the GitHub v1.0.0 release PDF."
+message: "Please cite the Zenodo report below when using MicellarEquilibrium or its computational supplement."
 title: "MicellarEquilibrium"
 type: software
 version: "1.0.0"

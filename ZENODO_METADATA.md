@@ -1,7 +1,5 @@
 # A Linked Equilibrium and Spectroscopic Framework for Micellar Drug Solubilization
 
-**Manuscript download.** Use the [verified MicellarEquilibrium v1.0.0 manuscript](https://github.com/sapnaanam/MicellarEquilibrium/releases/download/v1.0.0/FINAL_MANUSCRIPT.pdf). On 13 December 2026, the Zenodo record linked below served a different document under the filename `FINAL_MANUSCRIPT.pdf`. The equation guide matched this release.
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160071.svg)](https://doi.org/10.5281/zenodo.25160071)  
 [Zenodo record for version 1.0.0](https://doi.org/10.5281/zenodo.25160071)
 
@@ -28,7 +26,7 @@
 
 ## Description
 
-This exploratory report connects the binding states of surfactant monomers and micelles with dissolved-dose conservation, a conditional aggregation threshold and state-specific optical response. Synthetic experiments assess prediction and parameter recovery across four measurement designs. Zenodo lists two PDFs. The [GitHub release](https://github.com/sapnaanam/MicellarEquilibrium/releases/tag/v1.0.0) supplies the verified report, standalone equation guide, scripts, corrected results, verification documentation and figures. The work does not establish experimental validation or saturation solubility.
+This exploratory report connects the binding states of surfactant monomers and micelles with dissolved-dose conservation, a conditional aggregation threshold and state-specific optical response. Synthetic experiments assess prediction and parameter recovery across four measurement designs. Zenodo hosts the report PDF, equation guide PDF and complete v1.0.0 ZIP. The [GitHub release](https://github.com/sapnaanam/MicellarEquilibrium/releases/tag/v1.0.0) supplies the verified report, standalone equation guide, scripts, corrected results, verification documentation and figures. The work does not establish experimental validation or saturation solubility.
 
 ## Attribution and disclosures
 
