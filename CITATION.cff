@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the report below when using MicellarEquilibrium or its computational supplement."
+message: "Cite the Zenodo report record. For the verified manuscript, use the GitHub v1.0.0 release PDF."
 title: "MicellarEquilibrium"
 type: software
 version: "1.0.0"
@@ -18,6 +18,8 @@ keywords:
   - thermodynamic linkage
 preferred-citation:
   type: report
+  doi: "10.5281/zenodo.25160071"
+  url: "https://github.com/sapnaanam/MicellarEquilibrium/releases/download/v1.0.0/FINAL_MANUSCRIPT.pdf"
   title: "A Linked Equilibrium and Spectroscopic Framework for Micellar Drug Solubilization"
   year: 2026
   version: "1.0.0"

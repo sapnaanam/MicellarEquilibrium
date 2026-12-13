@@ -1,5 +1,10 @@
 # A Linked Equilibrium and Spectroscopic Framework for Micellar Drug Solubilization
 
+**Manuscript download.** Use the [verified MicellarEquilibrium v1.0.0 manuscript](https://github.com/sapnaanam/MicellarEquilibrium/releases/download/v1.0.0/FINAL_MANUSCRIPT.pdf). On 13 December 2026, the Zenodo record linked below served a different document under the filename `FINAL_MANUSCRIPT.pdf`. The equation guide matched this release.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160071.svg)](https://doi.org/10.5281/zenodo.25160071)  
+[Zenodo record for version 1.0.0](https://doi.org/10.5281/zenodo.25160071)
+
 Exploratory Theoretical and Computational Research Report. Version 1.0.0.
 
 **Sapna Anam** (sole and corresponding author)  
@@ -11,7 +16,7 @@ See the [mathematical reference guide](EQUATION_REFERENCE_GUIDE.pdf) for a self-
 
 **Rights.** Copyright © 2026 Sapna Anam. [MIT](LICENSE-CODE.txt) covers original software. [CC BY 4.0](LICENSE-CONTENT.md) covers the original manuscript, guide, figures and synthetic data to the extent the author holds the applicable rights. Third-party terms remain in force.
 
-**Citation.** Anam, S. (2026). A Linked Equilibrium and Spectroscopic Framework for Micellar Drug Solubilization. Exploratory Theoretical and Computational Research Report, version 1.0.0.
+**Citation.** Anam, S. (2026). A Linked Equilibrium and Spectroscopic Framework for Micellar Drug Solubilization (Version 1.0.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25160071
 
 **Integrity.** SHA256SUMS records the hash of each distributed file except itself. Check it before regenerating outputs in a separate working copy.
 
