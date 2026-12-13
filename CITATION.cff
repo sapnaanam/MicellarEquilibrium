@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the report below when using MicellarEquilibrium or its computational supplement."
+title: "MicellarEquilibrium"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Anam"
+    given-names: "Sapna"
+    affiliation: "Colloidal and Computational Laboratory, Government College University Faisalabad, Pakistan."
+    email: "sapnaanam46@gmail.com"
+    orcid: "https://orcid.org/0009-0000-2861-7481"
+license: MIT
+abstract: "Python software for synthetic linked equilibrium and spectroscopic calculations. The accompanying report, guide, figures and synthetic data are separately licensed under CC BY 4.0 to the extent of the author's rights."
+keywords:
+  - micellization
+  - drug solubilization
+  - spectroscopy
+  - thermodynamic linkage
+preferred-citation:
+  type: report
+  title: "A Linked Equilibrium and Spectroscopic Framework for Micellar Drug Solubilization"
+  year: 2026
+  version: "1.0.0"
+  authors:
+    - family-names: "Anam"
+      given-names: "Sapna"
+      affiliation: "Colloidal and Computational Laboratory, Government College University Faisalabad, Pakistan."
+      email: "sapnaanam46@gmail.com"
+      orcid: "https://orcid.org/0009-0000-2861-7481"
+
